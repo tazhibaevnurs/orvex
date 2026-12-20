@@ -1,0 +1,10 @@
+{
+  "name": "orvex-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Orvex — product engineering studio website (static, RU/EN, Three.js)",
+  "scripts": {
+    "dev": "npx --yes serve . -l 3000",
+    "start": "npx --yes serve . -l 3000"
+  }
+}

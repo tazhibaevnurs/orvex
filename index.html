@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orvex — студия разработки</title>
+<meta name="description" content="Orvex — product engineering studio: websites, business automation, mobile apps and AI agents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="grain"></div><div class="vignette"></div>
+
+<header class="nav" id="nav">
+ <div class="wrap">
+  <a href="#home" class="logo" aria-label="Orvex">
+   <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="11" stroke="#f3f2ee" stroke-width="2.4"/><ellipse cx="16" cy="16" rx="15" ry="5.5" transform="rotate(-28 16 16)" stroke="#ff4d2e" stroke-width="1.6"/><circle cx="28.4" cy="9.6" r="2.2" fill="#ff4d2e"/></svg>
+   Orvex
+  </a>
+  <nav class="links" id="links">
+   <a href="#projects" data-en="Work">Работы</a>
+   <a href="#services" data-en="Services">Услуги</a>
+   <a href="#industries" data-en="Industries">Отрасли</a>
+   <a href="#process" data-en="Process">Процесс</a>
+   <a href="#pricing" data-en="Engagement">Форматы</a>
+   <a href="#faq" data-en="FAQ">Вопросы</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="ru">RU</button><button type="button" data-lang="en">EN</button></div>
+  <a href="#contact" class="btn pri"><span data-en="Let’s talk">Обсудить проект</span> <span class="ar">→</span></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+ </div>
+</header>
+
+<main>
+<div id="v-home">
+ <section class="hero" id="home" data-cam="7,0">
+  <div class="wrap">
+   <div class="kicker" data-en="Product engineering studio">Студия продуктовой разработки</div>
+   <h1 id="htitle" data-en="Digital product engineering for ambitious companies">Инженерия цифровых продуктов для амбициозных компаний</h1>
+   <p class="lead rv" data-en="Orvex is a team of designers, engineers and AI specialists. We design, build and scale web platforms, mobile apps, business automation and AI agents — from the first idea to millions of users.">Orvex — команда дизайнеров, инженеров и AI-специалистов. Проектируем, разрабатываем и масштабируем веб-платформы, мобильные приложения, автоматизацию бизнеса и AI-агентов — от первой идеи до миллионов пользователей.</p>
+   <div class="cta rv">
+    <a href="#contact" class="btn pri"><span data-en="Let’s talk">Обсудить проект</span> <span class="ar">→</span></a>
+    <a href="#projects" class="btn" data-en="See our work">Смотреть работы</a>
+   </div>
+   <div class="assure rv"><span data-en="Reply within 24 hours">Ответ в течение 24 часов</span><span data-en="NDA from the first call">NDA с первого звонка</span><span data-en="Free estimate">Бесплатная оценка</span></div>
+  </div>
+  <div class="scrollhint"><span data-en="Scroll">Листайте</span><i></i></div>
+ </section>
+
+ <div class="marq"><div class="lbl" data-en="We build with the technologies of industry leaders">Строим на технологиях лидеров индустрии</div><div class="vp"><div class="t" id="marq"></div></div></div>
+
+ <section class="band" id="work" data-cam="-6,0">
+  <div class="wrap">
+   <div class="head rv"><div><div class="kicker" data-en="Selected work">Избранные работы</div><h2 data-en="Products we’ve shipped">Продукты, которые мы запустили</h2></div><a href="#projects" class="btn"><span data-en="All projects">Все проекты</span> <span class="ar">→</span></a></div>
+   <div class="pcards" id="featured"></div>
+  </div>
+ </section>
+
+ <div id="services">
+  <div class="svcintro wrap rv"><div class="kicker" data-en="What we do">Что мы делаем</div><h2 style="max-width:16ch" data-en="Four capabilities. One team. Full cycle.">Четыре направления. Одна команда. Полный цикл.</h2></div>
+
+  <section class="svc r" data-cam="-15,0">
+   <div class="wrap"><article class="card rv">
+    <div class="tag"><span data-en="Web platforms & websites">Веб-платформы и сайты</span><em data-en="from 2 weeks">от 2 недель</em></div>
+    <h2 data-en="Websites that sell from the first screen">Сайты, которые продают с первого экрана</h2>
+    <p data-en="Strategy, UX, bespoke design and fast code. We build corporate sites, landing pages, e-commerce and web platforms with 3D and motion — so your brand looks world-class.">Стратегия, UX, уникальный дизайн и быстрый код. Делаем корпоративные сайты, лендинги, e-commerce и веб-платформы с 3D и анимацией — чтобы бренд выглядел на уровне мировых лидеров.</p>
+    <ul class="ticks"><li data-en="Bespoke design, no templates">Дизайн с нуля, без шаблонов</li><li data-en="3D, WebGL and motion design">3D, WebGL и моушн-дизайн</li><li data-en="Green Core Web Vitals and technical SEO">Core Web Vitals в зелёной зоне и техническое SEO</li><li data-en="Headless CMS and localisation">Headless CMS и мультиязычность</li></ul>
+    <div class="meta"><span class="pill">Next.js</span><span class="pill">React</span><span class="pill">Three.js</span><span class="pill">Sanity</span></div>
+   </article></div>
+  </section>
+
+  <section class="svc" data-cam="-33,0">
+   <div class="wrap"><article class="card rv">
+    <div class="tag"><span data-en="Business automation">Автоматизация бизнеса</span><em data-en="from 3 weeks">от 3 недель</em></div>
+    <h2 data-en="Let machines do the routine. Let people decide.">Рутину — машинам, решения — людям</h2>
+    <p data-en="We find the processes that eat your team’s hours and turn them into systems: CRM, ERP, inventory, payments and reporting connected into one flow that runs without manual work.">Находим процессы, на которые уходят часы, и превращаем их в систему: CRM, ERP, склад, платежи и отчётность связаны в единый поток, который работает без ручного труда.</p>
+    <ul class="ticks"><li data-en="CRM, ERP and payment integrations">Интеграции CRM, ERP, 1С и платёжных систем</li><li data-en="Internal portals and client dashboards">Внутренние порталы и личные кабинеты</li><li data-en="Real-time analytics and reporting">Аналитика и отчёты в реальном времени</li><li data-en="Workflows on n8n or a custom backend">Workflow на n8n или собственный бэкенд</li></ul>
+    <div class="meta"><span class="pill">Node.js</span><span class="pill">Python</span><span class="pill">PostgreSQL</span><span class="pill">n8n</span></div>
+   </article></div>
+  </section>
+
+  <section class="svc r" data-cam="-51,0">
+   <div class="wrap"><article class="card rv">
+    <div class="tag"><span data-en="Mobile apps">Мобильные приложения</span><em data-en="from 8 weeks">от 8 недель</em></div>
+    <h2 data-en="Apps people come back to">Приложения, которые хочется открыть снова</h2>
+    <p data-en="iOS and Android apps built for daily use: thoughtful UX, smooth interfaces, offline mode, payments and analytics — all the way to App Store and Google Play release.">iOS и Android-приложения для ежедневного использования: продуманный UX, плавный интерфейс, офлайн-режим, платежи и аналитика — до публикации в App Store и Google Play.</p>
+    <ul class="ticks"><li data-en="Native or Flutter / React Native">Нативно или Flutter / React Native</li><li data-en="Push, subscriptions, Apple Pay and Google Pay">Push, подписки, Apple Pay и Google Pay</li><li data-en="Store release and review handling">Публикация и прохождение ревью сторов</li><li data-en="Product analytics and A/B testing">Продуктовая аналитика и A/B-тесты</li></ul>
+    <div class="meta"><span class="pill">Swift</span><span class="pill">Kotlin</span><span class="pill">Flutter</span><span class="pill">Firebase</span></div>
+   </article></div>
+  </section>
+
+  <section class="svc" data-cam="-69,0">
+   <div class="wrap"><article class="card rv">
+    <div class="tag"><span data-en="AI agents & LLM">AI-агенты и LLM</span><em data-en="from 4 weeks">от 4 недель</em></div>
+    <h2 data-en="Agents that think, act and report back">Агенты, которые думают, действуют и отчитываются</h2>
+    <p data-en="We build AI agents that do real work: handle requests, search your knowledge base, update the CRM, call customers and hand complex cases to your team.">Создаём AI-агентов, которые выполняют реальную работу: обрабатывают заявки, ищут по базе знаний, заполняют CRM, звонят клиентам и передают сложные случаи вашей команде.</p>
+    <ul class="ticks"><li data-en="Agents connected to your tools">Агенты с доступом к вашим системам</li><li data-en="RAG search over your documents">RAG-поиск по документам и базе знаний</li><li data-en="Voice assistants and multi-agent systems">Голосовые ассистенты и мультиагентные системы</li><li data-en="Evals, audit logs and data security">Контроль качества, журналы и защита данных</li></ul>
+    <div class="meta"><span class="pill">Claude</span><span class="pill">OpenAI</span><span class="pill">LangGraph</span><span class="pill">pgvector</span></div>
+   </article></div>
+  </section>
+ </div>
+
+ <section class="band" id="numbers" data-cam="-84,0">
+  <div class="wrap">
+   <div class="head rv"><div><div class="kicker" data-en="Orvex in numbers">Orvex в цифрах</div><h2 style="max-width:18ch" data-en="A boutique studio with enterprise experience">Бутиковая студия с опытом большой компании</h2></div></div>
+   <div class="nums rv">
+    <div><b>8<i>+</i></b><span data-en="years building software">лет в разработке</span></div>
+    <div><b>50<i>+</i></b><span data-en="products launched">запущенных проектов</span></div>
+    <div><b>10<i>+</i></b><span data-en="designers and engineers">дизайнеров и инженеров</span></div>
+    <div><b>100<i>%</i></b><span data-en="of source code and access goes to you">исходников и доступов — вам</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="band" id="industries" data-cam="-93,0">
+  <div class="wrap">
+   <div class="head rv"><div><div class="kicker" data-en="Industries">Отрасли</div><h2 data-en="We speak your industry">Понимаем специфику вашего рынка</h2></div><p class="lead" data-en="Domain knowledge means fewer explanations, faster decisions and products that pass compliance the first time.">Знание отрасли — это меньше объяснений, быстрее решения и продукты, которые с первого раза проходят требования регуляторов.</p></div>
+   <div class="ind" id="ind"></div>
+  </div>
+ </section>
+
+ <section class="band" id="process" data-cam="-102,0">
+  <div class="wrap">
+   <div class="head rv"><div><div class="kicker" data-en="How we work">Как мы работаем</div><h2 data-en="A clear path from idea to growth">Прозрачный путь от идеи до роста</h2></div><p class="lead" data-en="A working demo every two weeks. You always know what’s done, what’s next and what it costs.">Демо работающего продукта каждые две недели. Вы всегда знаете, что сделано, что дальше и сколько это стоит.</p></div>
+   <div class="steps">
+    <div class="card step rv"><div class="n"><span data-en="Discovery">Исследование</span><small data-en="1–2 wks">1–2 нед</small></div><h3 data-en="Deep dive">Погружение</h3><p data-en="Interviews, market and competitor analysis, process mapping, scope and an exact estimate.">Интервью, анализ рынка и конкурентов, карта процессов, ТЗ и точная смета.</p></div>
+    <div class="card step rv"><div class="n"><span data-en="Design">Дизайн</span><small data-en="2–4 wks">2–4 нед</small></div><h3 data-en="Prototype & UI">Прототип и UI</h3><p data-en="Clickable prototype, design system and final screens for every device.">Кликабельный прототип, дизайн-система и финальные макеты под все устройства.</p></div>
+    <div class="card step rv"><div class="n"><span data-en="Build">Разработка</span><small data-en="sprints">спринты</small></div><h3 data-en="Engineering">Сборка продукта</h3><p data-en="Two-week sprints, code review, automated tests and a demo every 14 days.">Двухнедельные спринты, код-ревью, автотесты и демо каждые 14 дней.</p></div>
+    <div class="card step rv"><div class="n"><span data-en="Launch">Запуск</span><small data-en="1 wk">1 нед</small></div><h3 data-en="Release">Релиз</h3><p data-en="Load testing, cloud deployment, store release and team onboarding.">Нагрузочные тесты, деплой в облако, публикация в сторах, обучение команды.</p></div>
+    <div class="card step rv"><div class="n"><span data-en="Growth">Рост</span><small data-en="ongoing">постоянно</small></div><h3 data-en="Evolve">Развитие</h3><p data-en="24/7 support, monitoring, analytics and new features driven by user data.">Поддержка 24/7, мониторинг, аналитика и новые функции по данным пользователей.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="band price" id="pricing" data-cam="-111,0">
+  <div class="wrap">
+   <div class="head rv"><div><div class="kicker" data-en="Engagement models">Форматы работы</div><h2 data-en="Choose how we start">Выберите, как нам начать</h2></div><p class="lead" data-en="We’ll give you an exact quote after a short call — usually within 48 hours.">Точную стоимость назовём после короткого созвона — обычно в течение 48 часов.</p></div>
+   <div class="grid3">
+    <div class="card hot rv"><span class="badge" data-en="Most popular">Чаще всего выбирают</span><h3 data-en="Fixed-scope project">Проект под ключ</h3><div class="sum"><span style="white-space:nowrap"><span data-en="from">от</span>&nbsp;$4&nbsp;900</span></div><p data-en="A website, app, automation or AI agent with fixed scope, timeline and price.">Сайт, приложение, автоматизация или AI-агент с фиксированным объёмом, сроком и ценой.</p><ul class="ticks"><li data-en="From discovery to release">От исследования до релиза</li><li data-en="Dedicated project manager">Выделенный менеджер проекта</li><li data-en="60 days of free support">60 дней бесплатной поддержки</li></ul><a href="#contact" class="btn pri"><span data-en="Get an estimate">Получить оценку</span> <span class="ar">→</span></a></div>
+    <div class="card rv"><h3 data-en="Dedicated team">Выделенная команда</h3><div class="sum"><span style="white-space:nowrap"><span data-en="from">от</span>&nbsp;$12&nbsp;000</span> <small data-en="/ month">/ мес</small></div><p data-en="A cross-functional team that grows your product alongside you, month after month.">Кросс-функциональная команда, которая развивает ваш продукт вместе с вами на постоянной основе.</p><ul class="ticks"><li data-en="Flexible team composition">Гибкий состав команды</li><li data-en="Weekly releases">Еженедельные релизы</li><li data-en="SLA and 24/7 support">SLA и поддержка 24/7</li></ul><a href="#contact" class="btn" data-en="Build a team">Собрать команду</a></div>
+    <div class="card rv"><h3 data-en="Team extension">Усиление команды</h3><div class="sum"><span style="white-space:nowrap"><span data-en="from">от</span>&nbsp;$35</span> <small data-en="/ hour">/ час</small></div><p data-en="Senior engineers, designers or AI specialists join your in-house team within a week.">Сеньор-инженеры, дизайнеры или AI-специалисты подключаются к вашей команде за неделю.</p><ul class="ticks"><li data-en="Start in 5–7 days">Старт через 5–7 дней</li><li data-en="Your processes and tools">Ваши процессы и инструменты</li><li data-en="Scale up or down anytime">Масштабирование в любой момент</li></ul><a href="#contact" class="btn" data-en="Hire specialists">Подобрать специалистов</a></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="band" id="why" data-cam="-119,0">
+  <div class="wrap">
+   <div class="head rv"><div><div class="kicker" data-en="Why Orvex">Почему Orvex</div><h2 data-en="We work like your own team">Работаем как ваша собственная команда</h2></div></div>
+   <div class="why">
+    <div class="card rv"><svg viewBox="0 0 40 40" fill="none" stroke="#ffb199" stroke-width="1.6"><rect x="6" y="9" width="28" height="24" rx="4"/><path d="M6 16h28M13 5v7M27 5v7"/><circle cx="20" cy="25" r="3" fill="#ff4d2e" stroke="none"/></svg><h3 data-en="Fixed timeline and price">Фиксированные сроки и цена</h3><p data-en="The estimate is approved before we start. No surprises at the end of the month.">Смета утверждается до старта. Никаких сюрпризов в конце месяца.</p></div>
+    <div class="card rv"><svg viewBox="0 0 40 40" fill="none" stroke="#ffb199" stroke-width="1.6"><circle cx="15" cy="14" r="5"/><circle cx="27" cy="16" r="4"/><path d="M5 33c1-6 5-9 10-9s9 3 10 9M24 25c4 0 8 2 10 8"/><circle cx="15" cy="14" r="1.6" fill="#ff4d2e" stroke="none"/></svg><h3 data-en="Senior-only team">Только сеньоры</h3><p data-en="Engineers and designers with experience shipping world-class products.">Инженеры и дизайнеры с опытом запуска продуктов мирового уровня.</p></div>
+    <div class="card rv"><svg viewBox="0 0 40 40" fill="none" stroke="#ffb199" stroke-width="1.6"><path d="M14 12l-8 8 8 8M26 12l8 8-8 8"/><path d="M22 9l-4 22" stroke="#ff4d2e"/></svg><h3 data-en="You own the code">Код и права — ваши</h3><p data-en="Source code, documentation and every access — handed over. No lock-in.">Передаём исходники, документацию и все доступы. Вы ни от кого не зависите.</p></div>
+    <div class="card rv"><svg viewBox="0 0 40 40" fill="none" stroke="#ffb199" stroke-width="1.6"><path d="M20 5l12 5v9c0 8-5 13-12 16C13 32 8 27 8 19v-9z"/><path d="M15 20l4 4 7-8" stroke="#ff4d2e"/></svg><h3 data-en="Security by default">Безопасность по умолчанию</h3><p data-en="NDA from day one, least-privilege access and GDPR-aware processes.">NDA с первого дня, минимальные права доступа и процессы с учётом GDPR.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="band" id="faq" data-cam="-126,0">
+  <div class="wrap faq">
+   <div class="head rv"><div><div class="kicker" data-en="FAQ">Вопросы</div><h2 data-en="Frequently asked questions">Частые вопросы</h2></div></div>
+   <details class="rv"><summary data-en="How much does development cost?">Сколько стоит разработка?</summary><p data-en="It depends on scope. Websites start at $4,900, mobile apps and platforms at $24,000. After a call and a short brief we prepare a phased estimate — free of charge.">Зависит от объёма. Сайт — от $4 900, мобильное приложение или платформа — от $24 000. После созвона и короткого брифа готовим смету с разбивкой по этапам — бесплатно.</p></details>
+   <details class="rv"><summary data-en="Do you work with international clients?">Работаете ли вы с клиентами из других стран?</summary><p data-en="Yes — most of our projects are international. We work under contract, invoice in USD or EUR and communicate in English and Russian.">Да, большинство проектов — международные. Работаем по договору, принимаем оплату в долларах и евро, общаемся на русском и английском.</p></details>
+   <details class="rv"><summary data-en="Can we start small?">Можно ли начать с небольшого этапа?</summary><p data-en="Absolutely. Many clients start with a prototype or MVP and continue once they see results. It’s the best way to find out if we’re a good fit.">Конечно. Многие клиенты начинают с прототипа или MVP и продолжают, когда видят результат. Это лучший способ проверить, подходим ли мы друг другу.</p></details>
+   <details class="rv"><summary data-en="What is an AI agent, and how is it better than a chatbot?">Что такое AI-агент и чем он лучше чат-бота?</summary><p data-en="A chatbot follows a script. An agent understands the task, uses your systems — CRM, email, knowledge base — and finishes the job, escalating complex cases to a person. We set guardrails, action logs and data protection.">Чат-бот отвечает по скрипту. Агент понимает задачу, пользуется вашими системами — CRM, почтой, базой знаний — и доводит работу до конца, а сложные случаи передаёт сотруднику. Мы настраиваем ограничения, журналы действий и защиту данных.</p></details>
+   <details class="rv"><summary data-en="What happens after launch?">Что будет после запуска?</summary><p data-en="We stay with you: monitoring, bug fixes, updates for new iOS and Android versions and new features. 24/7 support is available under an SLA.">Мы остаёмся на связи: мониторинг, исправление ошибок, обновления под новые версии iOS и Android, развитие функций. Поддержка 24/7 доступна по SLA.</p></details>
+  </div>
+ </section>
+
+ <section class="contact band" id="contact" data-cam="-133,0">
+  <div class="wrap">
+   <div class="card rv">
+    <div class="kicker" data-en="New project">Новый проект</div>
+    <h2 data-en="Got a project? Let’s talk">Есть проект? Давайте обсудим</h2>
+    <p class="lead" data-en="Tell us about it — within 48 hours we’ll come back with ideas, options and an estimate.">Расскажите о задаче — в течение 48 часов вернёмся с идеями, вариантами реализации и оценкой.</p>
+    <form id="cform" novalidate>
+     <div class="f full"><span data-en="What do you need?">Что нужно сделать</span><div class="chips" id="cchips"><button type="button" class="chip" aria-pressed="false" data-en="Website">Сайт</button><button type="button" class="chip" aria-pressed="false" data-en="Automation">Автоматизация</button><button type="button" class="chip" aria-pressed="false" data-en="Mobile app">Мобильное приложение</button><button type="button" class="chip" aria-pressed="false" data-en="AI agent">AI-агент</button></div></div>
+     <label class="f"><span data-en="Name">Имя</span><input id="c-name" required autocomplete="name" placeholder="Как к вам обращаться" data-en-ph="Your name"></label>
+     <label class="f"><span data-en="Telegram or phone">Telegram или телефон</span><input id="c-mail" required autocomplete="tel" placeholder="@username или +996…" data-en-ph="@username or +996…"></label>
+     <label class="f"><span data-en="Company">Компания</span><input id="c-co" autocomplete="organization" placeholder="Название компании" data-en-ph="Company name"></label>
+     <label class="f"><span data-en="Budget">Бюджет</span><select id="c-bud"><option data-en="Not sure yet">Пока не знаю</option><option data-en="under $5,000">до $5 000</option><option>$5 000 – $25 000</option><option>$25 000 – $75 000</option><option data-en="over $75,000">больше $75 000</option></select></label>
+     <label class="f full"><span data-en="About the project">О проекте</span><textarea id="c-msg" placeholder="Цель, сроки, ссылки на примеры…" data-en-ph="Goals, timeline, links to references…"></textarea></label>
+     <div class="f full"><button class="btn pri" type="submit"><span data-en="Send request">Отправить заявку</span> <span class="ar">→</span></button></div>
+    </form>
+    <div class="sent" id="sent" role="status"><p data-en="Telegram opened with your request. Press Send so it reaches us.">Telegram открыт с текстом заявки. Нажмите «Отправить», чтобы она дошла до нас.</p></div>
+    <div class="direct"><span><span data-en="Telegram">Telegram</span>: <a href="https://t.me/tazhibaevn/" target="_blank" rel="noopener"><b>@tazhibaevn</b></a></span><span>WhatsApp: <a href="https://wa.me/996506055056" target="_blank" rel="noopener"><b>+996 506 055 056</b></a></span></div>
+   </div>
+  </div>
+ </section>
+</div>
+
+<div id="v-projects">
+ <section class="ph">
+  <div class="wrap">
+   <div class="kicker" data-en="Portfolio">Портфолио</div>
+   <h1 data-en="Work">Проекты</h1>
+   <p class="lead" style="margin-top:22px" data-en="Websites, automation systems, mobile apps and AI agents we’ve designed and launched for our clients.">Сайты, системы автоматизации, мобильные приложения и AI-агенты, которые мы спроектировали и запустили для клиентов.</p>
+   <div class="bar">
+    <div class="chips" id="pfilter"></div>
+    <label class="search"><input id="psearch" type="search" placeholder="Поиск по проектам" data-en-ph="Search projects" aria-label="Search"></label>
+   </div>
+   <div class="pcards" id="pgrid"></div>
+  </div>
+ </section>
+ <section class="band"><div class="wrap"><div class="card rv" style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between"><h2 style="max-width:18ch" data-en="Your product could be next">Следующий проект может быть вашим</h2><a href="#contact" class="btn pri"><span data-en="Let’s talk">Обсудить проект</span> <span class="ar">→</span></a></div></div></section>
+</div>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fgrid">
+   <div><a href="#home" class="logo">Orvex</a><p style="color:var(--mute);max-width:36ch;margin:16px 0 0" data-en="Product engineering studio. Websites, automation, mobile apps and AI agents for companies worldwide.">Студия продуктовой разработки. Сайты, автоматизация, мобильные приложения и AI-агенты для компаний по всему миру.</p></div>
+   <div><h4 data-en="Services">Услуги</h4><a href="#services" data-en="Websites">Сайты</a><a href="#services" data-en="Automation">Автоматизация</a><a href="#services" data-en="Mobile apps">Мобильные приложения</a><a href="#services" data-en="AI agents">AI-агенты</a></div>
+   <div><h4 data-en="Studio">Студия</h4><a href="#projects" data-en="Work">Работы</a><a href="#industries" data-en="Industries">Отрасли</a><a href="#process" data-en="Process">Процесс</a><a href="#pricing" data-en="Engagement">Форматы</a></div>
+   <div><h4 data-en="Legal">Правовое</h4><a href="#contact" data-en="Privacy policy">Конфиденциальность</a><a href="#contact" data-en="Security">Безопасность</a><a href="#contact" data-en="Cookies">Cookies</a></div>
+   <div><h4 data-en="Contact">Контакты</h4><a href="https://t.me/tazhibaevn/" target="_blank" rel="noopener">Telegram</a><a href="https://wa.me/996506055056" target="_blank" rel="noopener">WhatsApp</a></div>
+  </div>
+  <div class="big">Orvex</div>
+  <div class="legal"><span data-en="© 2026 Orvex Studio. All rights reserved.">© 2026 Orvex Studio. Все права защищены.</span><span data-en="Figures, prices, contacts and projects are placeholders to replace.">Цифры, цены, контакты и проекты — примеры для замены.</span></div>
+ </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="assets/js/projects.js"></script>
+<script src="assets/js/main.js"></script>
+<script type="importmap">{"imports":{"three":"./assets/vendor/three/build/three.module.js","three/addons/":"./assets/vendor/three/examples/jsm/"}}</script>
+<script type="module" src="assets/js/scene.js"></script>
+</body>
+</html>
